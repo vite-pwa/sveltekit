@@ -2,6 +2,7 @@
 	import type { LayoutProps } from './$types';
 	import Header from '#lib/header/Header.svelte'
 	import { pwaInfo } from 'virtual:pwa-info'
+	import { pwaAssetsHead } from 'virtual:pwa-assets/head'
 	import '../app.css'
 
 	const { children }: LayoutProps = $props()
@@ -13,6 +14,9 @@
 <svelte:head>
 	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 	{@html webManifest}
+	{#each pwaAssetsHead.links as link (link.href)}
+		<link {...link} />
+	{/each}
 </svelte:head>
 
 <Header />

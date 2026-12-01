@@ -32,6 +32,7 @@
 		"@sveltejs/kit": "catalog:sveltekit3",
 		"@sveltejs/vite-plugin-svelte": "catalog:sveltekit3",
 		"@types/node": "catalog:types",
+		"@vite-pwa/assets-generator": "catalog:pwa",
 		"@vite-pwa/sveltekit": "workspace:*",
 		"@vitejs/devtools": "catalog:utils",
 		"cookie": "catalog:sveltekit3",

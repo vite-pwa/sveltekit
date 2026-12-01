@@ -46,6 +46,14 @@ export default defineConfig({
 				injectRegister: false,
 				scope: '/',
 				base: '/',
+				pwaAssets: {
+					image: 'static/favicon.svg',
+					preset: {
+						transparent: { sizes: [] },
+						maskable: { sizes: [] },
+						apple: { sizes: [180] },
+					},
+				},
 				// selfDestroying: process.env.SELF_DESTROYING_SW === 'true',
 				manifest: {
 					short_name: 'SvelteKit PWA',

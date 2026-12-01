@@ -6,6 +6,11 @@ import { nodeAdapter } from '../adapter.mjs'
 import { generateSW } from '../pwa.mjs'
 
 describe(`test-build: ${nodeAdapter ? 'node' : 'static'} adapter`, () => {
+  it('includes the generated Apple touch icon', () => {
+    const icon = `./build/${nodeAdapter ? 'client/' : ''}apple-touch-icon-180x180.png`
+    expect(existsSync(icon), `${icon} doesn't exist`).toBeTruthy()
+  })
+
   it(`service worker is generated: ${generateSW ? 'sw.js' : 'prompt-sw.js'}`, () => {
     const swName = `./build/${nodeAdapter ? 'client/' : ''}${generateSW ? 'sw.js' : 'prompt-sw.js'}`
     expect(existsSync(swName), `${swName} doesn't exist`).toBeTruthy()
