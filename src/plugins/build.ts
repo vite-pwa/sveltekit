@@ -54,5 +54,17 @@ export function SvelteKitBuildPlugin<
         }
       }
     },
+    writeBundle: {
+      order: 'pre',
+      sequential: true,
+      async handler() {
+        if (!ctx.envApi && ctx.viteConfig.build.ssr) {
+          return
+        }
+
+        const pwaAssetsGenerator = await ctx.pwaAssetsGenerator
+        await pwaAssetsGenerator?.generate()
+      },
+    },
   }
 }
