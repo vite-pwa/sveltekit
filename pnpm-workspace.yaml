@@ -30,7 +30,7 @@ overrides:
   '@types/node': 'catalog:types'
   chokidar: ^5.0.0
   rolldown: 'catalog:utils'
-  sharp: ^0.35.5
+  sharp: ^0.35.6
   semver: ^7.8.6
   why-is-node-running: 'catalog:utils'
 
@@ -46,7 +46,7 @@ catalogs:
     tsdown: ^0.23.7
   eslint:
     '@antfu/eslint-config': ^10.0.0
-    eslint: ^10.15.0
+    eslint: ^10.16.0
     eslint-plugin-antfu: ^3.3.1
     eslint-plugin-svelte: ^3.24.1
   pwa:
@@ -62,17 +62,17 @@ catalogs:
     '@sveltejs/adapter-static': npm:@sveltejs/adapter-static@3.0.0
     '@sveltejs/kit': npm:@sveltejs/kit@2.7.4
     '@sveltejs/vite-plugin-svelte': npm:@sveltejs/vite-plugin-svelte@3.1.2
-    svelte: npm:svelte@5.59.2
-    svelte-check: npm:svelte-check@4.7.8
+    svelte: npm:svelte@5.60.2
+    svelte-check: npm:svelte-check@4.7.9
     eslint: npm:eslint@8.57.0
     eslint-plugin-svelte: npm:eslint-plugin-svelte@2.46.1
   sveltekit2:
     '@sveltejs/adapter-node': npm:@sveltejs/adapter-node@5.5.7
     '@sveltejs/adapter-static': npm:@sveltejs/adapter-static@3.0.10
     '@sveltejs/kit': npm:@sveltejs/kit@2.63.0
-    '@sveltejs/vite-plugin-svelte': npm:@sveltejs/vite-plugin-svelte@7.3.2
-    svelte: npm:svelte@5.59.2
-    svelte-check: npm:svelte-check@4.7.8
+    '@sveltejs/vite-plugin-svelte': npm:@sveltejs/vite-plugin-svelte@7.3.3
+    svelte: npm:svelte@5.60.2
+    svelte-check: npm:svelte-check@4.7.9
   sveltekit3:
     "@eslint/js": ^10.0.1
     '@sveltejs/adapter-node': ^6.0.6
@@ -80,20 +80,20 @@ catalogs:
     # broken versions
     #    '@sveltejs/adapter-node': 6.0.0-next.10
     #    '@sveltejs/adapter-static': 4.0.0-next.4
-    '@sveltejs/kit': ^3.4.1
-    '@sveltejs/vite-plugin-svelte': ^7.3.2
+    '@sveltejs/kit': ^3.5.0
+    '@sveltejs/vite-plugin-svelte': ^7.3.3
     cookie: ^2.0.2
     globals: ^17.14.0
-    svelte: ^5.59.2
-    svelte-check: ^4.7.8
-    typescript-eslint: ^8.73.0
+    svelte: ^5.60.2
+    svelte-check: ^4.7.9
+    typescript-eslint: ^8.74.0
   test:
-    '@vitest/coverage-v8': ^5.1.1
-    '@vitest/ui': ^5.1.1
-    vitest: ^5.1.1
+    '@vitest/coverage-v8': ^5.1.2
+    '@vitest/ui': ^5.1.2
+    vitest: ^5.1.2
   types:
     '@types/debug': ^4.1.13
-    '@types/node': 24.19.2
+    '@types/node': 24.19.4
   typescript:
     typescript: ~6.0.3
   utils:
@@ -107,10 +107,10 @@ catalogs:
     magicast: ^0.5.5
     playwright-core: 1.65.1
     publint: ^0.3.25
-    rolldown: ~1.3.3
+    rolldown: ~1.3.4
     taze: 21.1.0
     verkit: ^0.5.0
-    vite: ^8.4.0
+    vite: ^8.4.1
     vite-plugin-inspect: ^12.1.0
     why-is-node-running: 3.2.3
   # vite 5
